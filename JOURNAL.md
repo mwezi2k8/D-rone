@@ -1,6 +1,6 @@
 # Drone CAD — Build journal
 
-Total time spent — ___ h ___ min
+Total time spent — 9 hour 10 min
 
 I wanted to see how everything would fit together in Fusion, from the plates in the middle to the props at the ends. Here are the parts of the model I worked through, with a CAD view for each.
 
