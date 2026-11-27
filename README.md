@@ -1,4 +1,4 @@
-<h1 align="center">Drone CAD</h1>
+<h1 align="center">Drone </h1>
 <p align="center">A quadcopter model with a stacked frame and space laid out for the flight electronics.</p>
 
 <p align="center"><img src="images/assembly.png" alt="Drone assembly with four arms and propellers" width="600"></p>
