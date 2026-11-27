@@ -1,5 +1,7 @@
 # Drone CAD — Build journal
 
+Total time spent — ___ h ___ min
+
 I wanted to see how everything would fit together in Fusion, from the plates in the middle to the props at the ends. Here are the parts of the model I worked through, with a CAD view for each.
 
 ## 1. The middle bit
@@ -45,5 +47,17 @@ I went back to the centre plate to see where the real parts could sit. The Pixha
 Next I need to fit the mounts and check there’s room to plug everything in and get the wires past the arm joints. I put the parts and the bench checks in the [BOM](BOM.csv) and [flight setup](FLIGHT-SETUP.md) so they’re easy to find when the build gets to that point.
 
 ![Rendering of the proposed electronics placement on the centre frame](images/electronics-layout.png)
+
+## 6. Putting together the flight setup guide
+
+Time spent — ___ h ___ min
+
+Once I knew where the electronics would sit, I wrote down what plugs into what. I started with the battery and power board, followed the power out to the four ESCs, and added the connections from the Pixhawk to the motors, GPS and receiver.
+
+I also wrote down what I’ll check before the first hover. I want to make sure the mounts fit and the wires clear the arm joints. Then I can test the motor order, spin direction and failsafes with the props off. Having that in one place should make the first bench test a lot easier to follow.
+
+![Electronics layout used as the starting point for the mounting and wiring notes](images/electronics-layout.png)
+
+[Read the flight setup guide](FLIGHT-SETUP.md)
 
 [Back to the README](README.md)
