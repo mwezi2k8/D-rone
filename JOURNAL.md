@@ -6,7 +6,7 @@ I wanted to see how everything would fit together in Fusion, from the plates in 
 
 ## 1. The middle bit
 
-Time spent — ___ h ___ min
+Time spent — 2 hour 10 min
 
 The centre is where all four arms meet. The frame is a stack of plates with a gap between them. There’s a big rectangular opening and two smaller cutouts in the outer plate. You can see the yellow battery through the opening, which helps make sense of how the plates stack up.
 
@@ -14,7 +14,7 @@ The centre is where all four arms meet. The frame is a stack of plates with a ga
 
 ## 2. Four arms later
 
-Time spent — ___ h ___ min
+Time spent — 1 hour 40 min
 
 The arms are probably my favourite part to look at. The triangular cutouts show up clearly on this one, and there’s a small joint about halfway along. From this angle you can follow the arm from the centre frame all the way to the motor mount.
 
@@ -22,7 +22,7 @@ The arms are probably my favourite part to look at. The triangular cutouts show 
 
 ## 3. On go the props
 
-Time spent — ___ h ___ min
+Time spent — 40 min
 
 Each arm gets a red motor and a two-blade prop. The mounts sit just behind the motors. Once all four props are in the view, it finally looks like a quadcopter.
 
@@ -32,7 +32,7 @@ The Fusion model shows 10-inch props. For the parts list, I went with the smalle
 
 ## 4. The whole thing in Fusion
 
-Time spent — ___ h ___ min
+Time spent — 50 min
 
 Here’s the full assembly with the timeline at the end. This is where I can see how much room is around the centre and how the four props sit relative to the frame.
 
@@ -40,7 +40,7 @@ Here’s the full assembly with the timeline at the end. This is where I can see
 
 ## 5. Making room for the electronics
 
-Time spent — ___ h ___ min
+Time spent — 1 hour 30 min
 
 I went back to the centre plate to see where the real parts could sit. The Pixhawk and PM07 sit near the middle, with two ESCs on each side. I left a spot above the controller for the GPS and space near the edge for the receiver. The grey boxes in the CAD view show the space each part needs.
 
@@ -50,7 +50,7 @@ Next I need to fit the mounts and check there’s room to plug everything in and
 
 ## 6. Putting together the flight setup guide
 
-Time spent — ___ h ___ min
+Time spent — 2 hour 20 min
 
 Once I knew where the electronics would sit, I wrote down what plugs into what. I started with the battery and power board, followed the power out to the four ESCs, and added the connections from the Pixhawk to the motors, GPS and receiver.
 
