@@ -1,0 +1,18 @@
+Subsystem,Part,Quantity,Requirement or fit check,Source
+Flight control,Holybro Pixhawk 6C Mini Model A current,1,54.3 x 39 x 17.5 mm body; include vibration isolation and USB access,https://docs.holybro.com/autopilot/pixhawk-6c-mini/technical-specification
+Power,Holybro PM07 14S analog power module and PDB,1,68 x 50 x 10 mm body; 45 x 45 mm holes; review supplied lead rating before use,https://holybro.com/collections/power-modules-pdbs/products/pixhawk-4-power-module-pm07
+Propulsion,LIGPOWER MN2212 V2.0 780 KV,4,Use the 780 KV version for the documented 4S and 9545B pairing; confirm 16 x 19 mm M2.5 pattern,https://www.ligpower.com/product/ligpower-mn2212-v2-motor-navigator-type.html
+Propulsion,LIGPOWER 9545B CW propeller,2,Verify prop hub and supplied motor adapter; order spares,https://www.ligpower.com/product/ligpower-mn2212-v2-motor-navigator-type.html
+Propulsion,LIGPOWER 9545B CCW propeller,2,Verify prop hub and supplied motor adapter; order spares,https://www.ligpower.com/product/ligpower-mn2212-v2-motor-navigator-type.html
+Propulsion,Hobbywing XRotor 20A 3-4S PWM ESC,4,52.4 x 21.5 x 7 mm main body; leave space for leads and capacitor,https://www.hobbywing.com/en/uploads/file/20221019/e1956d3f4f07c5da23c3652a53a20c8c.pdf
+Battery,Tattu 4S 2200 mAh 45C XT60 TAA22004S45X6,1,Candidate pack; confirm delivered dimensions and the complete connector path current rating,https://www.modellsport.gr/index.php?language=en&main_page=product_info&products_id=13825
+Navigation,Holybro M10 GPS with 10-pin GPS1 harness,1,Select the standard Pixhawk-compatible GPS1 version and mount away from high-current wiring,https://holybro.com/products/m10-gps
+Radio,RadioMaster RP3 V2 ExpressLRS 2.4 GHz receiver,1,Connect to an available full duplex UART for CRSF and route both antennas clear of the propellers,https://radiomasterrc.com/products/rp3-expresslrs-2-4ghz-nano-receiver
+Radio,RadioMaster Pocket ELRS 2.4 GHz transmitter,1,Select the ELRS version and matching receiver firmware region; add two compatible 18650 cells,https://radiomasterrc.com/products/pocket-radio-controller-m2
+Power,Rated battery connector and main loom,1 set,Select to suit peak and sustained measured load on a full pack; verify mating battery connector,
+Mechanics,Electronics tray and four ESC mounts,1 set,Design or select mounts after trial fit and leave airflow and cable clearance,
+Mechanics,Motor adapters and hardware,4 sets,Match arm pad and 16 x 19 mm M2.5 motor pattern; verify screw depth,
+Mechanics,Battery straps and anti-slip pad,1 set,Allow for lead strain relief and verify centre of gravity,
+Mechanics,GPS mount and receiver antenna supports,1 set,Verify mast height and propeller clearance,
+Wiring,Insulated power and signal harnesses and strain relief,1 set,Select wire gauges by measured current and lead length; route away from pinch points,
+Ground equipment,4S-compatible LiPo balance charger and power supply,1,Match battery connector and follow pack charging limits,

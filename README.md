@@ -1,14 +1,25 @@
-# Drone CAD
+<h1 align="center">Drone CAD</h1>
+<p align="center">A quadcopter model with a stacked frame and space laid out for the flight electronics.</p>
 
-A quadcopter model I put together in Fusion. It has four arms, a motor and propeller at each tip, and a stacked frame in the middle.
+<p align="center"><img src="images/assembly.png" alt="Drone assembly with four arms and propellers" width="600"></p>
 
-![Completed quadcopter assembly from Fusion](images/assembly.png)
+I modelled the drone in Fusion around a small stack of plates. Four arms stick out from the centre, with a red motor and a two-blade prop at each tip. My favourite detail is the row of triangular cutouts in the arms. They’re easy to miss until you turn the model a little.
 
-## CAD files
+## Electronics layout
+
+The flight controller and power board sit near the centre, with two ESCs on each side. I left room for the receiver near the edge and the GPS above the controller. The grey boxes show where the parts would go and how much space to leave.
+
+![CAD close-up showing the proposed electronics layout above the centre frame](images/electronics-layout.png)
+
+The BOM specifies the Pixhawk 6C Mini, PM07 power board and four XRotor 20A ESCs. It pairs 780 KV motors with 9545B props and a 4S battery. The assembly still shows the original 10-inch props from the Fusion model. The motor mounts, wiring clearance and current draw need to be checked on the physical drone before flight.
+
+## Project files
 
 | File | What’s inside |
 | --- | --- |
-| [drone_CAD.f3d](cad/drone_CAD.f3d) | The original Fusion design. |
-| [drone_CAD.step](cad/drone_CAD.step) | The completed assembly in STEP format for opening in other CAD tools. |
-
-The [build journal](JOURNAL.md) walks through the frame, arms and motor layout.
+| [Original Fusion design](cad/drone_CAD.f3d) | The editable model and its timeline |
+| [Original STEP assembly](cad/drone_CAD.step) | The original geometry for other CAD apps |
+| [Electronics layout STEP](cad/drone_electronics_layout.step) | The same assembly with electronics placement added |
+| [BOM](BOM.csv) | The selected parts, quantities, sources and fit checks |
+| [Flight setup](FLIGHT-SETUP.md) | The mounting plan, wiring and bench checks |
+| [Build journal](JOURNAL.md) | Notes and CAD images for each part of the build |
